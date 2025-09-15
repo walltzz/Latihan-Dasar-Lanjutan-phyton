@@ -1,0 +1,6 @@
+print(8 == 8)
+print(8 != 9)
+print(8 > 9)
+print(8 < 9)
+print(8 <= 9)
+print(9 >= 9)
